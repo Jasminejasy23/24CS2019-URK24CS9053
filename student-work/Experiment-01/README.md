@@ -2,7 +2,7 @@
 
 
 
-Course Code: 24CS2019  
+Course Code: 24CS2019
 
 Experiment Number: 01
 
@@ -16,7 +16,7 @@ To perform basic Git operations.
 
 \## Student Details
 
-Name: Sushmitha Jasmine  
+Name: Sushmitha Jasmine
 
 Register Number: URK24CS9053
 
@@ -45,4 +45,15 @@ Register Number: URK24CS9053
 \## Result
 
 Git operations were successfully performed.
+
+
+\## Feature Update
+
+This content was added using a separate Git branch.
+
+
+
+Branch Name: feature-update  
+
+Purpose: To demonstrate Git branching.
 
